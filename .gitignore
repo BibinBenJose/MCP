@@ -1,0 +1,16 @@
+# MCP Configuration with tokens
+mcp_config.json
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
